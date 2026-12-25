@@ -24,7 +24,7 @@ jobs:
           fetch-depth: 0
 
       - name: Validate release intent state
-        uses: wyrd-company/intentional@0.1.6
+        uses: wyrd-company/intentional@e060336ee919d107c27a16bceb32120c63d781f1 # 0.6.1
         with:
           command: check
           intentional-version: 0.1.6
